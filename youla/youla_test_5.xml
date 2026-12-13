@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Ads formatVersion="3" target="Avito.ru">
+  <Ad>
+    <Id>MT-YOULA-103-2402010-33</Id>
+    <Category>Запчасти и аксессуары</Category>
+    <GoodsType>Запчасти</GoodsType>
+    <Title>Редуктор заднего моста МАЗ 103-2402010-33 16×27</Title>
+    <Description>Редуктор заднего моста МАЗ 103-2402010-33 16×27.
+Артикул: 103-2402010-33.
+Производитель: МАЗ.
+Состояние: новое.
+Для автобусов МАЗ. Зубья 16×27.
+Доставка по России.</Description>
+    <Price>160000</Price>
+    <Address>Ростовская область</Address>
+    <Condition>Новое</Condition>
+    <Images>
+      <Image url="https://motortransmission.ru/image/cache/catalog/product/maz/IMG_912541-500x450.PNG" />
+    </Images>
+    <vas>
+      <turbo>0</turbo>
+      <boost>0</boost>
+      <premium>0</premium>
+    </vas>
+  </Ad>
+  <Ad>
+    <Id>MT-YOULA-103Т00-2402010</Id>
+    <Category>Запчасти и аксессуары</Category>
+    <GoodsType>Запчасти</GoodsType>
+    <Title>Редуктор заднего моста МАЗ 103Т00-2402010 9×28</Title>
+    <Description>Редуктор заднего моста МАЗ 103Т00-2402010 9×28.
+Артикул: 103Т00-2402010.
+Производитель: МАЗ.
+Состояние: новое.
+Для автобусов МАЗ. Зубья 9×28.
+Доставка по России.</Description>
+    <Price>160000</Price>
+    <Address>Ростовская область</Address>
+    <Condition>Новое</Condition>
+    <Images>
+      <Image url="https://motortransmission.ru/image/cache/catalog/product333/103T00-2402010_1-500x450.jpg" />
+    </Images>
+    <vas>
+      <turbo>0</turbo>
+      <boost>0</boost>
+      <premium>0</premium>
+    </vas>
+  </Ad>
+  <Ad>
+    <Id>MT-YOULA-105-2402010-33</Id>
+    <Category>Запчасти и аксессуары</Category>
+    <GoodsType>Запчасти</GoodsType>
+    <Title>Редуктор заднего моста МАЗ 105-2402010-33 18×27</Title>
+    <Description>Редуктор заднего моста МАЗ 105-2402010-33 18×27.
+Артикул: 105-2402010-33.
+Производитель: МАЗ.
+Состояние: новое.
+Для автобусов МАЗ. Зубья 18×27.
+Доставка по России.</Description>
+    <Price>150000</Price>
+    <Address>Ростовская область</Address>
+    <Condition>Новое</Condition>
+    <Images>
+      <Image url="https://motortransmission.ru/image/cache/catalog/product333/105-2402010-33_1-500x450.jpg" />
+    </Images>
+    <vas>
+      <turbo>0</turbo>
+      <boost>0</boost>
+      <premium>0</premium>
+    </vas>
+  </Ad>
+  <Ad>
+    <Id>MT-YOULA-64229-2502010-030</Id>
+    <Category>Запчасти и аксессуары</Category>
+    <GoodsType>Запчасти</GoodsType>
+    <Title>Редуктор среднего моста МАЗ 64229-2502010-030</Title>
+    <Description>Редуктор среднего моста МАЗ 64229-2502010-030.
+Артикул: 64229-2502010-030.
+Производитель: МАЗ.
+Состояние: новое.
+Зубья 15×24, блокировка, фланец 8 отверстий, круглый картер.
+Доставка по России.</Description>
+    <Price>180000</Price>
+    <Address>Ростовская область</Address>
+    <Condition>Новое</Condition>
+    <Images>
+      <Image url="https://motortransmission.ru/image/cache/catalog/product/IMG_8971-500x450.PNG" />
+    </Images>
+    <vas>
+      <turbo>0</turbo>
+      <boost>0</boost>
+      <premium>0</premium>
+    </vas>
+  </Ad>
+  <Ad>
+    <Id>MT-YOULA-4370-2402010-001</Id>
+    <Category>Запчасти и аксессуары</Category>
+    <GoodsType>Запчасти</GoodsType>
+    <Title>Редуктор заднего моста МАЗ-4370 11×38</Title>
+    <Description>Редуктор заднего моста МАЗ-4370 11×38.
+Артикул: 4370-2402010-001.
+Производитель: МАЗ.
+Состояние: новое.
+Артикул 4370-2402010-001. Для МАЗ-4370 «Зубрёнок». Зубья 11×38.
+Доставка по России.</Description>
+    <Price>149000</Price>
+    <Address>Ростовская область</Address>
+    <Condition>Новое</Condition>
+    <Images>
+      <Image url="https://motortransmission.ru/image/cache/catalog/product/price/2025-03-21%2017.33.00-500x450.png" />
+    </Images>
+    <vas>
+      <turbo>0</turbo>
+      <boost>0</boost>
+      <premium>0</premium>
+    </vas>
+  </Ad>
+</Ads>
