@@ -1,6 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Ads formatVersion="3" target="Avito.ru">
   <Ad>
+    <ManagerName>Александр</ManagerName>
     <Id>MT-YOULA-103-2402010-33</Id>
     <Category>Запчасти и аксессуары</Category>
     <GoodsType>Запчасти</GoodsType>
@@ -24,6 +25,7 @@
     </vas>
   </Ad>
   <Ad>
+    <ManagerName>Александр</ManagerName>
     <Id>MT-YOULA-103Т00-2402010</Id>
     <Category>Запчасти и аксессуары</Category>
     <GoodsType>Запчасти</GoodsType>
@@ -47,6 +49,7 @@
     </vas>
   </Ad>
   <Ad>
+    <ManagerName>Александр</ManagerName>
     <Id>MT-YOULA-105-2402010-33</Id>
     <Category>Запчасти и аксессуары</Category>
     <GoodsType>Запчасти</GoodsType>
@@ -70,6 +73,7 @@
     </vas>
   </Ad>
   <Ad>
+    <ManagerName>Александр</ManagerName>
     <Id>MT-YOULA-64229-2502010-030</Id>
     <Category>Запчасти и аксессуары</Category>
     <GoodsType>Запчасти</GoodsType>
@@ -93,6 +97,7 @@
     </vas>
   </Ad>
   <Ad>
+    <ManagerName>Александр</ManagerName>
     <Id>MT-YOULA-4370-2402010-001</Id>
     <Category>Запчасти и аксессуары</Category>
     <GoodsType>Запчасти</GoodsType>
