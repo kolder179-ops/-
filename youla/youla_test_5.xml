@@ -2,10 +2,12 @@
 <Ads formatVersion="3" target="Avito.ru">
   <Ad>
     <ManagerName>Александр</ManagerName>
+    <ContactPhone>+79586383994</ContactPhone>
     <Id>MT-YOULA-103-2402010-33</Id>
     <Category>Запчасти и аксессуары</Category>
     <GoodsType>Запчасти</GoodsType>
     <TypeId>11-629</TypeId>
+    <ProductType>Для грузовиков и спецтехники</ProductType>
     <Title>Редуктор заднего моста МАЗ 103-2402010-33 16×27</Title>
     <Description>Редуктор заднего моста МАЗ 103-2402010-33 16×27.
 Артикул: 103-2402010-33.
@@ -16,6 +18,9 @@
     <Price>160000</Price>
     <Address>Ростовская область</Address>
     <Condition>Новое</Condition>
+    <Brand>МАЗ</Brand>
+    <OEM>103-2402010-33</OEM>
+    <Availability>В наличии</Availability>
     <Images>
       <Image url="https://motortransmission.ru/image/cache/catalog/product/maz/IMG_912541-500x450.PNG" />
     </Images>
@@ -27,10 +32,12 @@
   </Ad>
   <Ad>
     <ManagerName>Александр</ManagerName>
+    <ContactPhone>+79586383994</ContactPhone>
     <Id>MT-YOULA-103Т00-2402010</Id>
     <Category>Запчасти и аксессуары</Category>
     <GoodsType>Запчасти</GoodsType>
     <TypeId>11-629</TypeId>
+    <ProductType>Для грузовиков и спецтехники</ProductType>
     <Title>Редуктор заднего моста МАЗ 103Т00-2402010 9×28</Title>
     <Description>Редуктор заднего моста МАЗ 103Т00-2402010 9×28.
 Артикул: 103Т00-2402010.
@@ -41,6 +48,9 @@
     <Price>160000</Price>
     <Address>Ростовская область</Address>
     <Condition>Новое</Condition>
+    <Brand>МАЗ</Brand>
+    <OEM>103Т00-2402010</OEM>
+    <Availability>В наличии</Availability>
     <Images>
       <Image url="https://motortransmission.ru/image/cache/catalog/product333/103T00-2402010_1-500x450.jpg" />
     </Images>
@@ -52,10 +62,12 @@
   </Ad>
   <Ad>
     <ManagerName>Александр</ManagerName>
+    <ContactPhone>+79586383994</ContactPhone>
     <Id>MT-YOULA-105-2402010-33</Id>
     <Category>Запчасти и аксессуары</Category>
     <GoodsType>Запчасти</GoodsType>
     <TypeId>11-629</TypeId>
+    <ProductType>Для грузовиков и спецтехники</ProductType>
     <Title>Редуктор заднего моста МАЗ 105-2402010-33 18×27</Title>
     <Description>Редуктор заднего моста МАЗ 105-2402010-33 18×27.
 Артикул: 105-2402010-33.
@@ -66,6 +78,9 @@
     <Price>150000</Price>
     <Address>Ростовская область</Address>
     <Condition>Новое</Condition>
+    <Brand>МАЗ</Brand>
+    <OEM>105-2402010-33</OEM>
+    <Availability>В наличии</Availability>
     <Images>
       <Image url="https://motortransmission.ru/image/cache/catalog/product333/105-2402010-33_1-500x450.jpg" />
     </Images>
@@ -77,10 +92,12 @@
   </Ad>
   <Ad>
     <ManagerName>Александр</ManagerName>
+    <ContactPhone>+79586383994</ContactPhone>
     <Id>MT-YOULA-64229-2502010-030</Id>
     <Category>Запчасти и аксессуары</Category>
     <GoodsType>Запчасти</GoodsType>
     <TypeId>11-629</TypeId>
+    <ProductType>Для грузовиков и спецтехники</ProductType>
     <Title>Редуктор среднего моста МАЗ 64229-2502010-030</Title>
     <Description>Редуктор среднего моста МАЗ 64229-2502010-030.
 Артикул: 64229-2502010-030.
@@ -91,6 +108,9 @@
     <Price>180000</Price>
     <Address>Ростовская область</Address>
     <Condition>Новое</Condition>
+    <Brand>МАЗ</Brand>
+    <OEM>64229-2502010-030</OEM>
+    <Availability>В наличии</Availability>
     <Images>
       <Image url="https://motortransmission.ru/image/cache/catalog/product/IMG_8971-500x450.PNG" />
     </Images>
@@ -102,10 +122,12 @@
   </Ad>
   <Ad>
     <ManagerName>Александр</ManagerName>
+    <ContactPhone>+79586383994</ContactPhone>
     <Id>MT-YOULA-4370-2402010-001</Id>
     <Category>Запчасти и аксессуары</Category>
     <GoodsType>Запчасти</GoodsType>
     <TypeId>11-629</TypeId>
+    <ProductType>Для грузовиков и спецтехники</ProductType>
     <Title>Редуктор заднего моста МАЗ-4370 11×38</Title>
     <Description>Редуктор заднего моста МАЗ-4370 11×38.
 Артикул: 4370-2402010-001.
@@ -116,6 +138,9 @@
     <Price>149000</Price>
     <Address>Ростовская область</Address>
     <Condition>Новое</Condition>
+    <Brand>МАЗ</Brand>
+    <OEM>4370-2402010-001</OEM>
+    <Availability>В наличии</Availability>
     <Images>
       <Image url="https://motortransmission.ru/image/cache/catalog/product/price/2025-03-21%2017.33.00-500x450.png" />
     </Images>
